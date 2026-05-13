@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Bantaeng Digital Map</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom right, #ffd6e7, #ffffff);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      background: rgba(255,255,255,0.7);
+      backdrop-filter: blur(8px);
+      border-radius: 25px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(255, 105, 180, 0.25);
+    }
+
+    h1 {
+      text-align: center;
+      color: #ff4f9a;
+      margin-bottom: 15px;
+      font-size: 40px;
+    }
+
+    .desc {
+      text-align: center;
+      color: #555;
+      margin-bottom: 40px;
+      line-height: 1.6;
+    }
+
+    .map-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .location {
+      position: relative;
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: 0.4s;
+      box-shadow: 0 8px 20px rgba(255, 105, 180, 0.2);
+    }
+
+    .location:hover {
+      transform: translateY(-8px) scale(1.02);
+    }
+
+    .location-name {
+      padding: 25px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      color: #ff4f9a;
+      background: #fff0f6;
+    }
+
+    .hidden-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.6s ease;
+      background: white;
+    }
+
+    .location:hover .hidden-content,
+    .location:active .hidden-content {
+      max-height: 500px;
+    }
+
+    .hidden-content img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .info {
+      padding: 20px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .info h3 {
+      color: #ff4f9a;
+      margin-bottom: 10px;
+    }
+
+    .maps-link {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      background: #ff4f9a;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .maps-link:hover {
+      background: #ff2f84;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>The Bantaeng Digital Map</h1>
+
+    <p class="desc">
+      Sentuh atau arahkan kursor ke nama lokasi untuk melihat foto tersembunyi
+      dan informasi menarik tentang tempat wisata di Bantaeng.
+    </p>
+
+    <div class="map-box">
+
+      <!-- SERUNI -->
+      <div class="location">
+        <div class="location-name">Seruni</div>
+
+        <div class="hidden-content">
+          <img src="https://share.google/B7cv3GVlC9yiVo523" alt="Seruni Bantaeng">
+
+          <div class="info">
+            <h3>Wisata Seruni</h3>
+            <p>
+              Seruni merupakan salah satu lokasi wisata terkenal di Bantaeng
+              dengan pemandangan alam yang indah dan udara yang sejuk.
+              Tempat ini cocok untuk menikmati suasana santai bersama keluarga.
+            </p>
+
+            <a class="maps-link"
+               href="https://maps.app.goo.gl/NwNPsKRXKtq2m9Xw9?g_st=aw"
+               target="_blank">
+               Lihat Lokasi
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- EREMERASA -->
+      <div class="location">
+        <div class="location-name">Eremerasa</div>
+
+        <div class="hidden-content">
+          <img src="https://share.google/waKpVAvDYTBi9T4u9" alt="Eremerasa Bantaeng">
+
+          <div class="info">
+            <h3>Eremerasa</h3>
+            <p>
+              Eremerasa dikenal dengan suasana pegunungan yang asri,
+              pemandangan hijau, dan udara yang segar.
+              Tempat ini menjadi salah satu destinasi favorit di Bantaeng.
+            </p>
+
+            <a class="maps-link"
+               href="https://maps.app.goo.gl/akvaNgrEfgxXhMMU8?g_st=aw"
+               target="_blank">
+               Lihat Lokasi
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- LOKA -->
+      <div class="location">
+        <div class="location-name">Loka</div>
+
+        <div class="hidden-content">
+          <img src="https://share.google/StgKK3zyEQhxcFAxU" alt="Loka Bantaeng">
+
+          <div class="info">
+            <h3>Loka</h3>
+            <p>
+              Loka menawarkan panorama alam yang menenangkan
+              dengan nuansa khas dataran tinggi Bantaeng.
+              Cocok dijadikan tempat refreshing dan fotografi.
+            </p>
+
+            <a class="maps-link"
+               href="https://maps.app.goo.gl/aQMRtPBUDJdiP3gw5?g_st=aw"
+               target="_blank">
+               Lihat Lokasi
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+  </html>
